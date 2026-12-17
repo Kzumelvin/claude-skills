@@ -1,0 +1,5 @@
+.DS_Store
+
+# Gerätedaten bleiben lokal, nur die Vorlage kommt ins Repo
+skills/*/geraete/*
+!skills/*/geraete/VORLAGE.md
