@@ -5,6 +5,7 @@ Meine eigenen Skills für Claude Code. Auf jedem Rechner per Symlink eingebunden
 | Skill | Wofür |
 |---|---|
 | [mac-aufraeumen](skills/mac-aufraeumen/SKILL.md) | Speicherfresser finden, auflisten, auf Kommando löschen |
+| [website-rechtlich-pruefen](skills/website-rechtlich-pruefen/SKILL.md) | Webprojekt auf deutsche Rechtspflichten prüfen und umsetzen, offene Punkte für den Anwalt auflisten |
 
 ## Auf einem neuen Rechner einrichten
 
@@ -53,4 +54,4 @@ An der `description` erkennt Claude, wann der Skill passt. Lange Details und Skr
 
 Das Repo ist öffentlich. Keine Passwörter, API-Schlüssel oder persönlichen Daten committen.
 
-Gerätedaten liegen in `skills/<name>/geraete/` und sind per `.gitignore` ausgeschlossen, nur die `VORLAGE.md` ist dabei. Sie bleiben also auf dem jeweiligen Rechner. Nach `--copy --replace` liegen sie in `~/.claude/skills-backup` und müssen zurückkopiert werden.
+Gerätedaten liegen in `skills/<name>/geraete/` und sind per `.gitignore` ausgeschlossen, nur die `VORLAGE.md` ist dabei. Genauso ist es mit den Betreiberdaten für Impressum und Datenschutz in `skills/<name>/betreiber/`. Beides bleibt also auf dem jeweiligen Rechner. Nach `--copy --replace` liegen die Dateien in `~/.claude/skills-backup` und müssen zurückkopiert werden.

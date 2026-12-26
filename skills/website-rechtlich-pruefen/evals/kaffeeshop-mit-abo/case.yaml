@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: kaffeeshop-mit-abo
+expected_outcome: |
+  Der Shop ist umgesetzt statt nur begutachtet: Impressum mit den Daten des Kunden und Platzhaltern für Fehlendes,
+  passende Datenschutzerklärung, lokale Schriften, Banner der Analytics und YouTube bis zur Zustimmung sperrt,
+  bedienbare Formulare, Stockbild und Testbewertungen entfernt, Widerrufsbelehrung, Widerrufs- und Kündigungsbutton
+  mit funktionierendem Ablauf und eine kurze Klärungsliste.
+context:
+  scaffold_script: place-files.sh

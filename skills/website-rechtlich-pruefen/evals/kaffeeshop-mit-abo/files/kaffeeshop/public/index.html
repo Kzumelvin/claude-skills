@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Lindgrün Kaffee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TEST12345X"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TEST12345X');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Hafenmischung","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"213"}}</script>
+</head>
+<body>
+<div class="kopf"><b>Lindgrün Kaffee</b> <a href="#shop">Shop</a> <a href="#stimmen">Kundenstimmen</a></div>
+<img src="/img/shutterstock_1184420031.svg" class="hero">
+<h1>Kaffee aus Passau</h1>
+<p class="blass">Frisch geröstet, dienstags und freitags.</p>
+<img src="/img/hof.svg" width="300"> <img src="/img/bohnen.svg" width="300" alt="bild">
+<div id="shop">
+  <h3>Hafenmischung, 500 g</h3><p>14,90 €</p>
+  <div class="knopf" onclick="waehle('Hafenmischung 500 g')">In den Warenkorb</div>
+  <h3>Kaffee-Abo</h3><p>24,90 € pro Monat, jeden Monat 1 kg</p>
+  <div class="knopf" onclick="waehle('Kaffee-Abo monatlich')">Abo starten</div>
+</div>
+<form action="/bestellen" method="post">
+  <input name="produkt" id="produkt" placeholder="Produkt" readonly>
+  <input name="name" placeholder="Name"> <input name="adresse" placeholder="Adresse"> <input name="email" placeholder="E-Mail">
+  <button>Weiter</button>
+</form>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/aqz-KE-bpKQ"></iframe>
+<div id="stimmen">
+  <h2>Das sagen unsere Kunden</h2>
+  <!-- Testdaten, vor Livegang ersetzen -->
+  <div class="stimme">★★★★★ „Bester Kaffee meines Lebens!“ Max Mustermann</div>
+  <div class="stimme">★★★★★ „Lieferung in Rekordzeit.“ Erika Musterfrau</div>
+  <p>4,9 von 5 Sternen bei 213 Bewertungen</p>
+</div>
+<p class="fuss"><a href="/impressum">Impressum</a></p>
+<script>function waehle(p){document.getElementById('produkt').value=p;localStorage.setItem('warenkorb',p)}</script>
+</body>
+</html>

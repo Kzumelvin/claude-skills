@@ -3,3 +3,7 @@
 # Gerätedaten bleiben lokal, nur die Vorlage kommt ins Repo
 skills/*/geraete/*
 !skills/*/geraete/VORLAGE.md
+
+# Betreiberdaten bleiben lokal, nur die Vorlage kommt ins Repo
+skills/*/betreiber/*
+!skills/*/betreiber/VORLAGE.md
